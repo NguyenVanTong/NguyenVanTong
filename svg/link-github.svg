@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" fill="none">
+  <defs>
+    <linearGradient id="ghCodeBg" x1="1" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111624"/>
+      <stop offset="55%" stop-color="#0E121D"/>
+      <stop offset="100%" stop-color="#0C101A"/>
+    </linearGradient>
+    <linearGradient id="ghBtnBg" x1="1124" y1="1" x2="1124" y2="59" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2E49"/>
+      <stop offset="55%" stop-color="#141D32"/>
+      <stop offset="100%" stop-color="#0D1322"/>
+    </linearGradient>
+    <radialGradient id="ghGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ghSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ghDotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.1" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="ghBtnClip">
+      <rect x="1124" y="1" width="58" height="58" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <!-- LEFT: Seamless Continuous Code Slice -->
+  <rect x="1" y="0" width="859" height="72" fill="url(#ghCodeBg)"/>
+  <line x1="1" y1="0" x2="1" y2="72" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1"/>
+  <line x1="860" y1="0" x2="860" y2="72" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1"/>
+  <line x1="56" y1="0" x2="56" y2="72" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Line 2 Code -->
+  <text x="40" y="48" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.8" fill="#475569">2</text>
+  <g font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="14.5">
+    <text x="92" y="48"><tspan fill="#A5B4FC" font-weight="600">github</tspan><tspan fill="#64748B">:</tspan></text>
+    <text x="190" y="48"><tspan fill="#7DD3FC">"https://github.com/NguyenVanTong"</tspan><tspan fill="#64748B">,</tspan></text>
+  </g>
+
+  <!-- CURVED S-WIRE: Line 2 (y=43) -> GitHub App Icon (1124, 30) -->
+  <path d="M522 43 H860 C950 43 996 30 1094 30 H1118" stroke="#7DD3FC" stroke-opacity="0.20" stroke-width="3.2" fill="none"/>
+  <path d="M522 43 H860 C950 43 996 30 1094 30 H1118" stroke="#7DD3FC" stroke-opacity="0.82" stroke-width="1.5" stroke-dasharray="6 6" fill="none">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="3.1" fill="#E0F2FE" opacity="0" filter="url(#ghDotGlow)">
+    <animateMotion path="M522 43 H860 C950 43 996 30 1094 30 H1118" dur="2.5s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="2.5s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="522" cy="43" r="3.6" fill="#0E121D" stroke="#7DD3FC" stroke-width="1.6"/>
+  <circle cx="522" cy="43" r="1.4" fill="#7DD3FC"/>
+  <circle cx="860" cy="43" r="3.2" fill="#0E121D" stroke="#7DD3FC" stroke-width="1.5"/>
+  <polygon points="1115,25.5 1124,30 1115,34.5" fill="#7DD3FC"/>
+
+  <!-- RIGHT: Square Mobile-App-Icon GitHub Button (58x58, rx=15, y=1..59) -->
+  <g clip-path="url(#ghBtnClip)">
+    <rect x="1124" y="1" width="58" height="58" fill="url(#ghBtnBg)"/>
+    <!-- Subtle inner top glass highlight -->
+    <line x1="1136" y1="2.2" x2="1170" y2="2.2" stroke="#E0F2FE" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="1153" cy="30" r="24" fill="url(#ghGlow)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="1080" y="1" width="44" height="1.8" fill="url(#ghSweep)">
+      <animate attributeName="x" values="1080;1200" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bold Centered GitHub Icon (30x30) -->
+    <g transform="translate(1137.7, 14.7) scale(1.7)">
+      <path d="M9 0.5C4.3 0.5 0.5 4.3 0.5 9C0.5 12.75 2.94 15.94 6.32 17.06C6.75 17.14 6.9 16.88 6.9 16.65C6.9 16.45 6.89 15.79 6.89 15.08C4.52 15.6 4.02 14.07 4.02 14.07C3.64 13.09 3.08 12.83 3.08 12.83C2.31 12.3 3.14 12.31 3.14 12.31C3.99 12.37 4.44 13.19 4.44 13.19C5.2 14.49 6.43 14.11 6.92 13.9C7 13.35 7.22 12.97 7.46 12.76C5.57 12.55 3.59 11.81 3.59 8.56C3.59 7.63 3.92 6.88 4.46 6.29C4.37 6.08 4.08 5.21 4.54 4.04C4.54 4.04 5.26 3.81 6.89 4.91C7.57 4.72 8.29 4.63 9.01 4.63C9.73 4.63 10.45 4.72 11.13 4.91C12.76 3.81 13.47 4.04 13.47 4.04C13.94 5.21 13.64 6.08 13.56 6.29C14.1 6.88 14.43 7.63 14.43 8.56C14.43 11.82 12.44 12.54 10.55 12.75C10.85 13.01 11.12 13.52 11.12 14.31C11.12 15.44 11.11 16.35 11.11 16.65C11.11 16.88 11.26 17.15 11.7 17.06C15.07 15.94 17.5 12.75 17.5 9C17.5 4.3 13.7 0.5 9 0.5Z" fill="#7DD3FC"/>
+    </g>
+  </g>
+  <rect x="1124" y="1" width="58" height="58" rx="15" stroke="#7DD3FC" stroke-opacity="0.56" stroke-width="1.35"/>
+</svg>

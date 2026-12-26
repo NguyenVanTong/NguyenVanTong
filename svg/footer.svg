@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" fill="none">
+  <defs>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="1200" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151B2B"/>
+      <stop offset="50%" stop-color="#111624"/>
+      <stop offset="100%" stop-color="#151B2B"/>
+    </linearGradient>
+    <linearGradient id="ftBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#7DD3FC" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#6EE7B7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ftClip">
+      <rect x="1" y="1" width="1198" height="42" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ftClip)">
+    <rect x="1" y="1" width="1198" height="42" fill="url(#ftBg)"/>
+    <rect x="-260" y="1" width="260" height="1.8" fill="url(#ftBeam)">
+      <animate attributeName="x" values="-260;1240" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <circle cx="26" cy="22" r="3.5" fill="#6EE7B7">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="26" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" fill="#6EE7B7">TS 5.x</text>
+    <text x="94" y="26" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#475569">·</text>
+    <text x="108" y="26" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#94A3B8">UTF-8</text>
+    <text x="156" y="26" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#475569">·</text>
+    <text x="170" y="26" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#CBD5E1">READY TO COLLABORATE</text>
+
+    <text x="1174" y="26" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">
+      <tspan fill="#6EE7B7" font-weight="600">$ exit 0</tspan>
+      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#E2E8F0" font-weight="600" letter-spacing="1.2">NGUYEN VAN TONG</tspan>
+      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#C084FC" font-size="14" font-weight="700">∞</tspan>
+    </text>
+  </g>
+  <rect x="1" y="1" width="1198" height="42" rx="12" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1"/>
+</svg>

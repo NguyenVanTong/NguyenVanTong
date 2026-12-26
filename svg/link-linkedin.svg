@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" fill="none">
+  <defs>
+    <linearGradient id="liCodeBg" x1="1" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111624"/>
+      <stop offset="55%" stop-color="#0E121D"/>
+      <stop offset="100%" stop-color="#0C101A"/>
+    </linearGradient>
+    <linearGradient id="liBtnBg" x1="1124" y1="7" x2="1124" y2="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#262044"/>
+      <stop offset="55%" stop-color="#181730"/>
+      <stop offset="100%" stop-color="#101122"/>
+    </linearGradient>
+    <radialGradient id="liGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="liSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="liDotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.1" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="liBtnClip">
+      <rect x="1124" y="7" width="58" height="58" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <!-- LEFT: Seamless Continuous Code Slice -->
+  <rect x="1" y="0" width="859" height="72" fill="url(#liCodeBg)"/>
+  <line x1="1" y1="0" x2="1" y2="72" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1"/>
+  <line x1="860" y1="0" x2="860" y2="72" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1"/>
+  <line x1="56" y1="0" x2="56" y2="72" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Line 3 Code -->
+  <text x="40" y="30" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.8" fill="#475569">3</text>
+  <g font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="14.5">
+    <text x="92" y="30"><tspan fill="#A5B4FC" font-weight="600">linkedin</tspan><tspan fill="#64748B">:</tspan></text>
+    <text x="190" y="30"><tspan fill="#C084FC">"https://linkedin.com/in/nguyenvantong"</tspan><tspan fill="#64748B">,</tspan></text>
+  </g>
+
+  <!-- CURVED S-WIRE: Line 3 (y=25) -> LinkedIn App Icon (1124, 36) -->
+  <path d="M566 25 H860 C950 25 996 36 1094 36 H1118" stroke="#C084FC" stroke-opacity="0.20" stroke-width="3.2" fill="none"/>
+  <path d="M566 25 H860 C950 25 996 36 1094 36 H1118" stroke="#C084FC" stroke-opacity="0.82" stroke-width="1.5" stroke-dasharray="6 6" fill="none">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" begin="0.45s" repeatCount="indefinite"/>
+  </path>
+  <circle r="3.1" fill="#F3E8FF" opacity="0" filter="url(#liDotGlow)">
+    <animateMotion path="M566 25 H860 C950 25 996 36 1094 36 H1118" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="566" cy="25" r="3.6" fill="#0E121D" stroke="#C084FC" stroke-width="1.6"/>
+  <circle cx="566" cy="25" r="1.4" fill="#C084FC"/>
+  <circle cx="860" cy="25" r="3.2" fill="#0E121D" stroke="#C084FC" stroke-width="1.5"/>
+  <polygon points="1115,31.5 1124,36 1115,40.5" fill="#C084FC"/>
+
+  <!-- RIGHT: Square Mobile-App-Icon LinkedIn Button (58x58, rx=15, y=7..65) -->
+  <g clip-path="url(#liBtnClip)">
+    <rect x="1124" y="7" width="58" height="58" fill="url(#liBtnBg)"/>
+    <line x1="1136" y1="8.2" x2="1170" y2="8.2" stroke="#F3E8FF" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="1153" cy="36" r="24" fill="url(#liGlow)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="1080" y="7" width="44" height="1.8" fill="url(#liSweep)">
+      <animate attributeName="x" values="1080;1200" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bold Centered LinkedIn Icon (30x30) -->
+    <g transform="translate(1137.7, 20.7) scale(1.7)">
+      <rect x="1" y="1" width="16" height="16" rx="3.4" fill="#C084FC" fill-opacity="0.18" stroke="#C084FC" stroke-width="1.2"/>
+      <circle cx="5.4" cy="5.6" r="1.15" fill="#C084FC"/>
+      <rect x="4.4" y="7.8" width="2" height="5.6" rx="0.5" fill="#C084FC"/>
+      <path d="M8.4 7.8 H10.2 V8.7 C10.6 8.1 11.4 7.6 12.4 7.6 C13.9 7.6 14.6 8.5 14.6 10.2 V13.4 H12.6 V10.5 C12.6 9.6 12.2 9.2 11.5 9.2 C10.7 9.2 10.3 9.7 10.3 10.5 V13.4 H8.4 Z" fill="#C084FC"/>
+    </g>
+  </g>
+  <rect x="1124" y="7" width="58" height="58" rx="15" stroke="#C084FC" stroke-opacity="0.56" stroke-width="1.35"/>
+</svg>

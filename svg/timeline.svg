@@ -1,0 +1,848 @@
+<svg width="1200" height="2040" viewBox="0 0 1200 2040" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="2040" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D14" />
+      <stop offset="35%" stop-color="#121622" />
+      <stop offset="72%" stop-color="#101420" />
+      <stop offset="100%" stop-color="#0D1019" />
+    </linearGradient>
+
+    <linearGradient id="frameRim" x1="0" y1="0" x2="1200" y2="2040" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.28" />
+    </linearGradient>
+
+    <linearGradient id="roadAsphalt" x1="0" y1="250" x2="0" y2="1960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C2233" />
+      <stop offset="50%" stop-color="#21283B" />
+      <stop offset="100%" stop-color="#1C2233" />
+    </linearGradient>
+
+    <linearGradient id="roadCurb" x1="0" y1="250" x2="0" y2="1960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.30" />
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.36" />
+    </linearGradient>
+
+    <linearGradient id="headlightCone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.78" />
+      <stop offset="65%" stop-color="#FDE68A" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="carBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="55%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+
+    <linearGradient id="roomGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+
+    <linearGradient id="glassTower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#164E63" />
+      <stop offset="50%" stop-color="#0E3A5D" />
+      <stop offset="100%" stop-color="#0B2545" />
+    </linearGradient>
+
+    <radialGradient id="spotHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.68" />
+      <stop offset="60%" stop-color="#7DD3FC" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="portalGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.30" />
+      <stop offset="55%" stop-color="#7DD3FC" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#020617" flood-opacity="0.62" />
+    </filter>
+
+    <filter id="roadShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#020617" flood-opacity="0.68" />
+    </filter>
+
+    <filter id="farHaze" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+
+    <radialGradient id="saigonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#A5B4FC" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0B0D14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="villageGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0B0D14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="townGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0B0D14" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="canvasClip">
+      <rect x="1" y="1" width="1198" height="2038" rx="22" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#canvasClip)">
+    <rect width="1200" height="2040" fill="url(#skyBg)" />
+
+    <!-- LAYER 1: FAR HORIZON ATMOSPHERIC DEPTH (Soft Blurred Light & Parallax Hills) -->
+    <ellipse cx="520" cy="210" rx="340" ry="120" fill="url(#villageGlow)" filter="url(#farHaze)" />
+    <ellipse cx="440" cy="860" rx="280" ry="110" fill="url(#townGlow)" filter="url(#farHaze)" />
+    <ellipse cx="835" cy="1195" rx="260" ry="150" fill="url(#saigonGlow)" filter="url(#farHaze)" />
+    <ellipse cx="440" cy="1620" rx="260" ry="110" fill="url(#villageGlow)" filter="url(#farHaze)" />
+
+    <path d="M 0 340 Q 340 278, 680 348 T 1200 315 L 1200 2040 L 0 2040 Z" fill="#151928" fill-opacity="0.5" />
+    <path d="M 0 850 Q 400 790, 780 860 T 1200 820 L 1200 2040 L 0 2040 Z" fill="#171C2D" fill-opacity="0.45" />
+    <path d="M 0 1445 Q 430 1375, 850 1455 T 1200 1405 L 1200 2040 L 0 2040 Z" fill="#131726" fill-opacity="0.55" />
+
+    <!-- Twinkling Twilight Stars -->
+    <g fill="#E0F2FE">
+      <circle cx="440" cy="108" r="1.8"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.4s" repeatCount="indefinite" /></circle>
+      <circle cx="560" cy="148" r="1.4"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="4.1s" repeatCount="indefinite" /></circle>
+      <circle cx="645" cy="96" r="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite" /></circle>
+      <circle cx="1145" cy="94" r="1.6" opacity="0.6" />
+      <circle cx="660" cy="492" r="1.6"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.7s" repeatCount="indefinite" /></circle>
+      <circle cx="420" cy="796" r="1.5" opacity="0.5" />
+      <circle cx="770" cy="1168" r="1.8"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.2s" repeatCount="indefinite" /></circle>
+      <circle cx="496" cy="1532" r="1.5" opacity="0.5" />
+      <circle cx="210" cy="1878" r="1.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.6s" repeatCount="indefinite" /></circle>
+      <circle cx="980" cy="1936" r="1.6" opacity="0.65" />
+    </g>
+
+    <!-- Header Bar -->
+    <g>
+      <rect x="34" y="20" width="32" height="20" rx="5" fill="#0B222A" stroke="#6EE7B7" stroke-opacity="0.5" stroke-width="1" />
+      <text x="50" y="34" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">03</text>
+      <text x="78" y="34" class="mono" font-size="12.5" font-weight="700" letter-spacing="2" fill="#F1F5F9">JOURNEY ROADMAP</text>
+      <text x="1166" y="34" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.8" fill="#7DD3FC">ORIGIN  →  ∞</text>
+      <line x1="34" y1="52" x2="1166" y2="52" stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="1" />
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- LAYER 2: CLEAN DEPTH-SHADED SCENERY (3 ICONIC OBJECTS PER ZONE)        -->
+    <!-- ====================================================================== -->
+
+    <!-- ZONE 1 (AGE 1–6 & TH THỪA ĐỨC 1): 3 CLEAN VILLAGE TREE GROUPS WITH DEPTH -->
+    <g>
+      <!-- Distant Soft Village Tree Line (Far Depth Layer) -->
+      <path d="M 355 224 Q 420 194, 485 214 Q 555 186, 625 212 Q 675 198, 725 224 Z" fill="#064E3B" fill-opacity="0.34" />
+
+      <!-- Object 1 (Left-Foreground): Swaying Coconut Palm -->
+      <g transform="translate(56, 174)">
+        <ellipse cx="0" cy="36" rx="18" ry="5" fill="#020617" fill-opacity="0.42" />
+        <path d="M 0 35 Q -6 6, -12 -24" stroke="#92400E" stroke-width="4.5" stroke-linecap="round" fill="none" />
+        <g transform="translate(-12, -24)" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round">
+          <path d="M 0 0 Q -18 -10, -26 5" />
+          <path d="M 0 0 Q -10 -20, 7 -18" />
+          <path d="M 0 0 Q 16 -14, 24 -2" />
+          <path d="M 0 0 Q 13 0, 18 14" />
+        </g>
+      </g>
+
+      <!-- Object 2 (Center-Midground): Grand Layered Village Banyan Tree -->
+      <g transform="translate(534, 184)">
+        <ellipse cx="0" cy="36" rx="36" ry="8" fill="#020617" fill-opacity="0.45" />
+        <rect x="-5" y="6" width="10" height="30" rx="3" fill="#78350F" />
+        <circle cx="16" cy="4" r="22" fill="#047857" />
+        <circle cx="-18" cy="4" r="22" fill="#059669" />
+        <circle cx="0" cy="-12" r="27" fill="#10B981" />
+        <circle cx="-8" cy="-18" r="13" fill="#6EE7B7" fill-opacity="0.35" />
+        <circle cx="-36" cy="-18" r="2" fill="#FDE68A" filter="url(#glow)"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.8s" repeatCount="indefinite" /></circle>
+        <circle cx="38" cy="-10" r="1.8" fill="#FDE68A" filter="url(#glow)"><animate attributeName="opacity" values="0.9;0.15;0.9" dur="3.3s" repeatCount="indefinite" /></circle>
+      </g>
+
+      <!-- Object 3 (Lower-Left Midground): Lush Countryside Pine Cluster -->
+      <g transform="translate(224, 344)">
+        <ellipse cx="0" cy="24" rx="26" ry="6" fill="#020617" fill-opacity="0.4" />
+        <rect x="-3" y="8" width="6" height="16" rx="2" fill="#78350F" />
+        <polygon points="0,-26 20,10 -20,10" fill="#047857" />
+        <polygon points="0,-36 15,-4 -15,-4" fill="#10B981" />
+        <circle cx="24" cy="14" r="12" fill="#059669" />
+      </g>
+    </g>
+
+    <!-- ZONE 2 (THCS CẨM ĐƯỜNG): 3 SPARSE COUNTRYSIDE OBJECTS WITH SCALE DEPTH -->
+    <g>
+      <!-- Object 1 (Midground Closer): 3D-Shaded Warm Rural Cottage -->
+      <g transform="translate(596, 470)">
+        <ellipse cx="44" cy="70" rx="46" ry="7" fill="#020617" fill-opacity="0.45" />
+        <rect x="10" y="26" width="52" height="42" rx="2" fill="#E2E8F0" />
+        <rect x="62" y="26" width="18" height="42" rx="2" fill="#94A3B8" />
+        <polygon points="2,28 36,4 70,28" fill="#EA580C" stroke="#FDBA74" stroke-width="1.2" />
+        <polygon points="36,4 70,28 84,28 52,4" fill="#C2410C" />
+        <rect x="20" y="40" width="14" height="14" rx="2" fill="#FDE68A" />
+        <rect x="42" y="42" width="13" height="26" rx="2" fill="#334155" />
+      </g>
+
+      <!-- Object 2 (Farther Scale — Smaller & Softer for Depth Recession) -->
+      <g transform="translate(838, 484)" opacity="0.82">
+        <ellipse cx="32" cy="54" rx="34" ry="5.5" fill="#020617" fill-opacity="0.38" />
+        <rect x="8" y="20" width="40" height="32" rx="2" fill="#CBD5E1" />
+        <rect x="48" y="20" width="13" height="32" rx="2" fill="#64748B" />
+        <polygon points="2,22 28,4 54,22" fill="#0284C7" stroke="#7DD3FC" stroke-width="1" />
+        <polygon points="28,4 54,22 64,22 40,4" fill="#0369A1" />
+        <rect x="16" y="31" width="10" height="10" rx="1.5" fill="#FDE68A" />
+        <rect x="33" y="33" width="10" height="19" rx="1.5" fill="#1C2233" />
+      </g>
+
+      <!-- Object 3 (Far-Right Framing): Single Peaceful Rural Tree -->
+      <g transform="translate(1134, 608)">
+        <ellipse cx="0" cy="30" rx="20" ry="5" fill="#020617" fill-opacity="0.42" />
+        <rect x="-3" y="8" width="6" height="22" rx="2" fill="#78350F" />
+        <circle cx="8" cy="2" r="15" fill="#047857" />
+        <circle cx="-4" cy="-4" r="18" fill="#10B981" />
+      </g>
+    </g>
+
+    <!-- ZONE 3 (THPT LONG THÀNH): 3 CLEAN TOWN OBJECTS + ATMOSPHERIC DEPTH -->
+    <g>
+      <!-- Object 1 (Far Sky Depth): Gliding Luminous Airplane -->
+      <g opacity="0.88">
+        <animateTransform attributeName="transform" type="translate" from="210 764" to="535 726" dur="14s" repeatCount="indefinite" />
+        <line x1="-48" y1="5" x2="-4" y2="1" stroke="#7DD3FC" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="6 4" />
+        <g transform="rotate(-6)">
+          <path d="M -8 0 L 10 -1.5 L 14 0 L 10 1.5 L -8 0 Z" fill="#E0F2FE" />
+          <polygon points="0,-1 4,-1 -3,-10 -6,-10" fill="#7DD3FC" />
+          <polygon points="0,1 4,1 -3,10 -6,10" fill="#7DD3FC" />
+          <circle cx="13" cy="0" r="1.6" fill="#FDE68A" filter="url(#glow)" />
+        </g>
+      </g>
+
+      <!-- Object 2 (Midground 3D Shaded Town Shophouse Pair) -->
+      <g transform="translate(310, 808)">
+        <ellipse cx="78" cy="108" rx="88" ry="9" fill="#020617" fill-opacity="0.48" />
+        <rect x="0" y="30" width="58" height="76" rx="4" fill="#1C2233" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.1" />
+        <rect x="-3" y="24" width="64" height="8" rx="2" fill="#3B82F6" />
+        <rect x="10" y="42" width="15" height="15" rx="2" fill="#FDE68A" fill-opacity="0.85" />
+        <rect x="33" y="42" width="15" height="15" rx="2" fill="#FDE68A" fill-opacity="0.85" />
+        <polygon points="4,70 54,70 58,77 0,77" fill="#F97316" />
+        <rect x="12" y="79" width="34" height="27" rx="2" fill="#7DD3FC" fill-opacity="0.28" stroke="#7DD3FC" stroke-width="1" />
+        <rect x="68" y="0" width="66" height="106" rx="4" fill="#1E1B4B" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.1" />
+        <rect x="134" y="4" width="18" height="102" rx="2" fill="#111033" />
+        <rect x="78" y="16" width="18" height="15" rx="2" fill="#93C5FD" fill-opacity="0.75" />
+        <rect x="106" y="16" width="18" height="15" rx="2" fill="#FDE68A" fill-opacity="0.85" />
+        <rect x="78" y="44" width="18" height="15" rx="2" fill="#FDE68A" fill-opacity="0.8" />
+        <rect x="106" y="44" width="18" height="15" rx="2" fill="#93C5FD" fill-opacity="0.7" />
+        <rect x="88" y="74" width="26" height="32" rx="3" fill="#0F172A" stroke="#A5B4FC" stroke-width="1" />
+      </g>
+
+      <!-- Object 3 (Far Eastern Horizon Depth): Airport Control Tower -->
+      <g transform="translate(1086, 632)" opacity="0.78">
+        <ellipse cx="20" cy="64" rx="22" ry="4.5" fill="#020617" fill-opacity="0.4" />
+        <rect x="14" y="24" width="12" height="38" fill="#1C2233" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1" />
+        <polygon points="4,24 10,12 30,12 36,24" fill="#0F2942" stroke="#7DD3FC" stroke-width="1.2" />
+        <rect x="10" y="15" width="20" height="6" rx="1" fill="#7DD3FC" fill-opacity="0.65" />
+        <line x1="20" y1="0" x2="20" y2="12" stroke="#7DD3FC" stroke-width="1.4" />
+        <circle cx="20" cy="0" r="2.6" fill="#F43F5E" filter="url(#glow)">
+          <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+
+    <!-- ZONE 4 (ĐH CÔNG NGHIỆP TP.HCM): 3 ICONIC SAIGON LANDMARKS IN 3 DEPTH PLANES -->
+    <g>
+      <!-- Subtle Far Atmospheric City Silhouette (Depth Backdrop) -->
+      <g fill="#1E3A8A" fill-opacity="0.28">
+        <rect x="708" y="1188" width="24" height="96" rx="2" />
+        <rect x="740" y="1164" width="28" height="120" rx="2" />
+        <rect x="836" y="1176" width="26" height="108" rx="2" />
+        <rect x="936" y="1196" width="32" height="88" rx="2" />
+      </g>
+
+      <!-- Shimmering Saigon River Reflection Base -->
+      <rect x="692" y="1282" width="298" height="14" rx="7" fill="#0C2D48" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1" />
+      <g stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round">
+        <line x1="724" y1="1289" x2="778" y2="1289"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.8s" repeatCount="indefinite" /></line>
+        <line x1="830" y1="1291" x2="892" y2="1291"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.2s" repeatCount="indefinite" /></line>
+      </g>
+
+      <!-- Object 1 (FAR PLANE — Towering): LANDMARK 81 -->
+      <g transform="translate(778, 1064)" opacity="0.9">
+        <line x1="26" y1="0" x2="26" y2="34" stroke="#7DD3FC" stroke-width="2" />
+        <circle cx="26" cy="0" r="3" fill="#F43F5E" filter="url(#glow)">
+          <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite" />
+        </circle>
+        <rect x="19" y="34" width="14" height="184" fill="#1D4ED8" stroke="#7DD3FC" stroke-width="0.9" />
+        <rect x="12" y="66" width="28" height="152" fill="#1E40AF" stroke="#60A5FA" stroke-width="0.9" />
+        <rect x="6" y="106" width="40" height="112" fill="#1E3A8A" stroke="#7DD3FC" stroke-width="0.9" />
+        <rect x="0" y="146" width="52" height="72" fill="#0F2942" stroke="#7DD3FC" stroke-width="1" />
+        <rect x="26" y="34" width="7" height="184" fill="#020617" fill-opacity="0.24" />
+        <rect x="26" y="106" width="20" height="112" fill="#020617" fill-opacity="0.22" />
+        <line x1="26" y1="36" x2="26" y2="214" stroke="#67E8F9" stroke-opacity="0.85" stroke-width="1.5" />
+        <rect x="19" y="36" width="14" height="6" fill="#67E8F9" filter="url(#glow)">
+          <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite" />
+        </rect>
+      </g>
+
+      <!-- Object 2 (MID PLANE — Iconic): BITEXCO FINANCIAL TOWER + HELIPAD -->
+      <g transform="translate(888, 1122)">
+        <ellipse cx="28" cy="162" rx="34" ry="6" fill="#020617" fill-opacity="0.45" />
+        <path d="M 8 160 L 12 36 Q 16 4, 28 0 Q 38 6, 41 42 L 48 160 Z" fill="#0E3A5D" stroke="#7DD3FC" stroke-width="1.3" />
+        <path d="M 28 0 Q 38 6, 41 42 L 48 160 L 28 160 Z" fill="#020617" fill-opacity="0.26" />
+        <g stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1">
+          <line x1="14" y1="38" x2="40" y2="38" />
+          <line x1="13" y1="60" x2="42" y2="60" />
+          <line x1="12" y1="82" x2="43" y2="82" />
+          <line x1="11" y1="104" x2="44" y2="104" />
+          <line x1="10" y1="126" x2="46" y2="126" />
+        </g>
+        <path d="M 41 48 L 66 48 L 62 54 L 41 52 Z" fill="#7DD3FC" stroke="#E0F2FE" stroke-width="1" />
+        <circle cx="62" cy="48" r="2.3" fill="#FDE68A" filter="url(#glow)">
+          <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite" />
+        </circle>
+      </g>
+
+      <!-- Object 3 (NEAR FOREGROUND PLANE): CHỢ BẾN THÀNH CLOCK TOWER -->
+      <g transform="translate(696, 1216)">
+        <ellipse cx="30" cy="68" rx="38" ry="6.5" fill="#020617" fill-opacity="0.52" />
+        <rect x="0" y="34" width="60" height="32" rx="2" fill="#FDE68A" stroke="#D97706" stroke-width="1.1" />
+        <polygon points="-2,34 8,24 52,24 62,34" fill="#DC2626" />
+        <rect x="17" y="4" width="26" height="62" rx="2" fill="#FEF3C7" stroke="#D97706" stroke-width="1.1" />
+        <polygon points="14,6 30,-4 46,6" fill="#DC2626" />
+        <circle cx="30" cy="20" r="7" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5" />
+        <line x1="30" y1="20" x2="30" y2="16" stroke="#FDE68A" stroke-width="1.3" />
+        <line x1="30" y1="20" x2="33" y2="21" stroke="#FDE68A" stroke-width="1.3" />
+        <path d="M 5 66 L 5 50 A 5 5 0 0 1 15 50 L 15 66 Z" fill="#1C2233" />
+        <path d="M 22 66 L 22 45 A 8 8 0 0 1 38 45 L 38 66 Z" fill="#1C2233" />
+        <path d="M 45 66 L 45 50 A 5 5 0 0 1 55 50 L 55 66 Z" fill="#1C2233" />
+      </g>
+    </g>
+
+    <!-- ZONE 5 (TMA SOLUTIONS & ∞ PORTAL): 3 CLEAN FUTURISTIC TECH-PARK OBJECTS -->
+    <g>
+      <!-- Object 1 (Mid-Left): Curved Glass Innovation Pavilion (3D Depth) -->
+      <g transform="translate(274, 1590)">
+        <ellipse cx="66" cy="80" rx="76" ry="8" fill="#020617" fill-opacity="0.48" />
+        <rect width="128" height="76" rx="10" fill="#0B2239" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.2" />
+        <path d="M 14 0 Q 64 -22, 114 0" fill="#0E3A5D" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="1.2" />
+        <rect x="86" y="0" width="42" height="76" rx="10" fill="#020617" fill-opacity="0.22" />
+        <rect x="14" y="18" width="100" height="16" rx="3" fill="#7DD3FC" fill-opacity="0.28" stroke="#7DD3FC" stroke-opacity="0.5" stroke-width="1" />
+        <rect x="14" y="44" width="44" height="16" rx="3" fill="#6EE7B7" fill-opacity="0.3" stroke="#6EE7B7" stroke-opacity="0.5" stroke-width="1" />
+        <rect x="70" y="44" width="44" height="32" rx="3" fill="#061426" stroke="#5EEAD4" stroke-width="1" />
+      </g>
+
+      <!-- Object 2 (Center-Mid): Pulsing Holographic Data Relay Tower -->
+      <g transform="translate(502, 1546)">
+        <ellipse cx="0" cy="126" rx="24" ry="5.5" fill="#020617" fill-opacity="0.45" />
+        <line x1="0" y1="0" x2="-14" y2="124" stroke="#5EEAD4" stroke-opacity="0.65" stroke-width="1.6" />
+        <line x1="0" y1="0" x2="14" y2="124" stroke="#5EEAD4" stroke-opacity="0.65" stroke-width="1.6" />
+        <line x1="-6" y1="50" x2="6" y2="50" stroke="#7DD3FC" stroke-opacity="0.5" stroke-width="1.2" />
+        <line x1="-10" y1="88" x2="10" y2="88" stroke="#7DD3FC" stroke-opacity="0.5" stroke-width="1.2" />
+        <circle cx="0" cy="0" r="4" fill="#6EE7B7" filter="url(#glow)" />
+        <circle cx="0" cy="0" r="6" stroke="#6EE7B7" stroke-width="1.4" fill="none">
+          <animate attributeName="r" values="6;26" dur="2.6s" repeatCount="indefinite" />
+          <animate attributeName="stroke-opacity" values="0.85;0" dur="2.6s" repeatCount="indefinite" />
+        </circle>
+      </g>
+
+      <!-- Object 3 (Bottom-Left Foreground Balance): Futuristic Glass Canopy -->
+      <g transform="translate(196, 1878)">
+        <ellipse cx="62" cy="68" rx="68" ry="7.5" fill="#020617" fill-opacity="0.45" />
+        <path d="M 8 64 L 22 26 Q 62 6, 102 26 L 116 64 Z" fill="#0B243B" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.2" />
+        <path d="M 32 64 L 42 36 Q 62 26, 82 36 L 92 64 Z" fill="#6EE7B7" fill-opacity="0.24" />
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- LAYER 3: ELEVATED SERPENTINE HIGHWAY (With Soft Elevation Drop Shadow) -->
+    <!-- ====================================================================== -->
+    <g filter="url(#roadShadow)">
+      <path d="M 208 256 C 470 256, 630 360, 928 360 C 1152 360, 1152 580, 860 624 C 620 660, 480 682, 292 682 C 52 682, 52 930, 320 972 C 540 1004, 680 1014, 862 1014 C 1168 1014, 1168 1310, 880 1348 C 650 1376, 520 1384, 358 1384 C 42 1384, 42 1695, 340 1740 C 570 1772, 720 1776, 900 1776 C 1140 1776, 1140 1954, 600 1954" stroke="url(#roadCurb)" stroke-width="42" stroke-linecap="round" fill="none" />
+      <path d="M 208 256 C 470 256, 630 360, 928 360 C 1152 360, 1152 580, 860 624 C 620 660, 480 682, 292 682 C 52 682, 52 930, 320 972 C 540 1004, 680 1014, 862 1014 C 1168 1014, 1168 1310, 880 1348 C 650 1376, 520 1384, 358 1384 C 42 1384, 42 1695, 340 1740 C 570 1772, 720 1776, 900 1776 C 1140 1776, 1140 1954, 600 1954" stroke="url(#roadAsphalt)" stroke-width="34" stroke-linecap="round" fill="none" />
+      <path d="M 208 256 C 470 256, 630 360, 928 360 C 1152 360, 1152 580, 860 624 C 620 660, 480 682, 292 682 C 52 682, 52 930, 320 972 C 540 1004, 680 1014, 862 1014 C 1168 1014, 1168 1310, 880 1348 C 650 1376, 520 1384, 358 1384 C 42 1384, 42 1695, 340 1740 C 570 1772, 720 1776, 900 1776 C 1140 1776, 1140 1954, 600 1954" stroke="#FDE68A" stroke-opacity="0.55" stroke-width="2.4" stroke-dasharray="14 14" stroke-linecap="round" fill="none">
+        <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.4s" repeatCount="indefinite" />
+      </path>
+
+      <!-- Road Stop Pads In Front Of Each Landmark Gate -->
+      <g stroke-width="2" fill="none">
+        <circle cx="208" cy="256" r="14" stroke="#7DD3FC" stroke-opacity="0.7" />
+        <rect x="906" y="347" width="44" height="26" rx="13" stroke="#FBBF24">
+          <animate attributeName="stroke-opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.14;0.16;0.21;0.23;1" values="0.25;0.25;1;1;0.25;0.25" />
+        </rect>
+        <rect x="270" y="669" width="44" height="26" rx="13" stroke="#7DD3FC">
+          <animate attributeName="stroke-opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.32;0.34;0.39;0.41;1" values="0.25;0.25;1;1;0.25;0.25" />
+        </rect>
+        <rect x="840" y="1001" width="44" height="26" rx="13" stroke="#A5B4FC">
+          <animate attributeName="stroke-opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.50;0.52;0.57;0.59;1" values="0.25;0.25;1;1;0.25;0.25" />
+        </rect>
+        <rect x="336" y="1371" width="44" height="26" rx="13" stroke="#7DD3FC">
+          <animate attributeName="stroke-opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.68;0.70;0.75;0.77;1" values="0.25;0.25;1;1;0.25;0.25" />
+        </rect>
+        <rect x="878" y="1763" width="44" height="26" rx="13" stroke="#6EE7B7">
+          <animate attributeName="stroke-opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.86;0.88;0.93;0.95;1" values="0.25;0.25;1;1;0.25;0.25" />
+        </rect>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- STAGE 1 (SMALLEST): HOME — AGE 1–6 (196 x 126 at 110, 84)              -->
+    <!-- ====================================================================== -->
+    <g transform="translate(110, 84)" filter="url(#softShadow)">
+      <rect x="4" y="118" width="188" height="8" rx="4" fill="#1E3A5F" />
+      <rect x="138" y="14" width="15" height="30" rx="3" fill="#B45309" />
+      <circle cx="145" cy="8" r="4.5" fill="#E2E8F0" fill-opacity="0.45">
+        <animate attributeName="cy" values="10;-8;10" dur="3.4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="3.4s" repeatCount="indefinite" />
+      </circle>
+      <rect x="26" y="56" width="144" height="64" rx="6" fill="#F1F5F9" />
+      <polygon points="12,58 98,10 184,58" fill="#F97316" stroke="#FDBA74" stroke-width="1.8" stroke-linejoin="round" />
+      <rect x="52" y="36" width="92" height="19" rx="5" fill="#0F172A" stroke="#FDBA74" stroke-width="1.2" />
+      <text x="98" y="49" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FDE68A">AGE 1–6</text>
+      <rect x="40" y="74" width="26" height="22" rx="4" fill="#FDE68A" stroke="#0F172A" stroke-width="1.4" />
+      <rect x="130" y="74" width="26" height="22" rx="4" fill="#FDE68A" stroke="#0F172A" stroke-width="1.4" />
+      <path d="M 84 120 L 84 84 A 14 14 0 0 1 112 84 L 112 120 Z" fill="#0EA5E9" stroke="#0F172A" stroke-width="1.4" />
+      <circle cx="20" cy="114" r="10" fill="#10B981" />
+      <circle cx="176" cy="114" r="10" fill="#10B981" />
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- STAGE 2 (LEVEL UP): TH THỪA ĐỨC 1 — 5 CLASSROOMS (1B..5B)              -->
+    <!-- Size: 336 x 162 at (760, 148) | Car stops at (928, 360) [0.15..0.22]   -->
+    <!-- ====================================================================== -->
+    <g transform="translate(760, 148)" filter="url(#softShadow)">
+      <ellipse cx="288" cy="82" rx="62" ry="38" fill="url(#spotHalo)">
+        <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.13;0.15;0.22;0.24;1" values="0.3;0.3;1;1;0.3;0.3" />
+      </ellipse>
+
+      <!-- Flagpole -->
+      <line x1="6" y1="68" x2="6" y2="156" stroke="#CBD5E1" stroke-width="2" />
+      <rect x="7" y="70" width="20" height="13" rx="1.5" fill="#EF4444" />
+      <circle cx="17" cy="76.5" r="2.2" fill="#FDE68A" />
+
+      <rect x="6" y="152" width="324" height="10" rx="5" fill="#1E3A5F" />
+      <rect x="12" y="50" width="312" height="104" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.2" />
+      <polygon points="2,52 30,20 306,20 334,52" fill="#EA580C" stroke="#FDBA74" stroke-width="1.6" stroke-linejoin="round" />
+
+      <!-- Built-in School Signboard -->
+      <rect x="54" y="4" width="228" height="30" rx="7" fill="#1C2233" stroke="#FBBF24" stroke-width="1.6" />
+      <text x="168" y="24" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#FDE68A">TH THỪA ĐỨC 1</text>
+
+      <!-- Exact 5 Classrooms: 1B, 2B, 3B, 4B, 5B (5B Highlighted) -->
+      <g>
+        <rect x="22" y="65" width="52" height="36" rx="5" fill="#1C2233" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2" />
+        <text x="48" y="87" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FDE68A">1B</text>
+        <rect x="82" y="65" width="52" height="36" rx="5" fill="#1C2233" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2" />
+        <text x="108" y="87" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FDE68A">2B</text>
+        <rect x="142" y="65" width="52" height="36" rx="5" fill="#1C2233" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2" />
+        <text x="168" y="87" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FDE68A">3B</text>
+        <rect x="202" y="65" width="52" height="36" rx="5" fill="#1C2233" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2" />
+        <text x="228" y="87" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FDE68A">4B</text>
+        <rect x="262" y="62" width="52" height="40" rx="6" fill="url(#roomGlow)" stroke="#FFFFFF" stroke-width="2" filter="url(#glow)">
+          <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.13;0.15;0.22;0.24;1" values="0.75;0.75;1;1;0.75;0.75" />
+        </rect>
+        <rect x="267" y="71" width="42" height="22" rx="5" fill="#0F172A" stroke="#FDE68A" stroke-width="1.3" />
+        <text x="288" y="86" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#FDE68A">5B</text>
+      </g>
+
+      <!-- School Entrance Gate -->
+      <rect x="138" y="114" width="60" height="40" rx="5" fill="#0F172A" />
+      <rect x="144" y="131" width="48" height="23" rx="3" fill="#7DD3FC" fill-opacity="0.28" stroke="#7DD3FC" stroke-width="1" />
+      <rect x="144" y="116" width="48" height="13" rx="3" fill="#F59E0B" />
+      <text x="168" y="126" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#0F172A">1–5B</text>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- STAGE 3 (LARGER): THCS CẨM ĐƯỜNG — 4 GRADES x 5 CLASSES (6/1..9/5)     -->
+    <!-- Size: 432 x 236 at (76, 394) | Car stops at (292, 682) [0.33..0.40]    -->
+    <!-- ====================================================================== -->
+    <g transform="translate(76, 394)" filter="url(#softShadow)">
+      <ellipse cx="138" cy="66" rx="68" ry="38" fill="url(#spotHalo)">
+        <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.31;0.33;0.40;0.42;1" values="0.3;0.3;1;1;0.3;0.3" />
+      </ellipse>
+
+      <rect x="8" y="226" width="416" height="10" rx="5" fill="#1E3A5F" />
+      <!-- 4-Story Sky-Blue & Pearl Campus -->
+      <rect x="16" y="42" width="400" height="186" rx="8" fill="#E0F2FE" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="1.3" />
+      <line x1="16" y1="84" x2="416" y2="84" stroke="#0284C7" stroke-opacity="0.32" stroke-width="2" />
+      <line x1="16" y1="120" x2="416" y2="120" stroke="#0284C7" stroke-opacity="0.32" stroke-width="2" />
+      <line x1="16" y1="156" x2="416" y2="156" stroke="#0284C7" stroke-opacity="0.32" stroke-width="2" />
+      <line x1="16" y1="192" x2="416" y2="192" stroke="#0284C7" stroke-opacity="0.32" stroke-width="2" />
+
+      <polygon points="4,44 34,16 398,16 428,44" fill="#0284C7" stroke="#7DD3FC" stroke-width="1.6" stroke-linejoin="round" />
+
+      <!-- Built-in Roof Signboard -->
+      <rect x="82" y="2" width="268" height="31" rx="7" fill="#0F172A" stroke="#7DD3FC" stroke-width="1.6" />
+      <text x="216" y="22" text-anchor="middle" class="sans" font-size="14" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">THCS CẨM ĐƯỜNG</text>
+
+      <!-- Exact 20 Classrooms: 4 Grades (6,7,8,9) x 5 Classes (/1../5), Spotlight 9/2 -->
+      <g>
+        <rect x="26" y="52" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="60" y="70" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">9/1</text>
+        <rect x="102" y="50" width="72" height="32" rx="6" fill="url(#roomGlow)" stroke="#FFFFFF" stroke-width="2" filter="url(#glow)">
+          <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.31;0.33;0.40;0.42;1" values="0.75;0.75;1;1;0.75;0.75" />
+        </rect>
+        <rect x="113" y="55" width="50" height="22" rx="5" fill="#0F172A" stroke="#7DD3FC" stroke-width="1.3" />
+        <text x="138" y="70" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#FDE68A">9/2</text>
+        <rect x="182" y="52" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="216" y="70" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">9/3</text>
+        <rect x="260" y="52" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="294" y="70" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">9/4</text>
+        <rect x="338" y="52" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="372" y="70" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">9/5</text>
+        <rect x="26" y="88" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="60" y="106" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">8/1</text>
+        <rect x="104" y="88" width="68" height="28" rx="4" fill="#0C2D48" stroke="#7DD3FC" stroke-opacity="0.75" stroke-width="1.2" />
+        <text x="138" y="106" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">8/2</text>
+        <rect x="182" y="88" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="216" y="106" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">8/3</text>
+        <rect x="260" y="88" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="294" y="106" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">8/4</text>
+        <rect x="338" y="88" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="372" y="106" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">8/5</text>
+        <rect x="26" y="124" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="60" y="142" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">7/1</text>
+        <rect x="104" y="124" width="68" height="28" rx="4" fill="#0C2D48" stroke="#7DD3FC" stroke-opacity="0.75" stroke-width="1.2" />
+        <text x="138" y="142" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">7/2</text>
+        <rect x="182" y="124" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="216" y="142" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">7/3</text>
+        <rect x="260" y="124" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="294" y="142" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">7/4</text>
+        <rect x="338" y="124" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="372" y="142" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">7/5</text>
+        <rect x="26" y="160" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="60" y="178" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">6/1</text>
+        <rect x="104" y="160" width="68" height="28" rx="4" fill="#0C2D48" stroke="#7DD3FC" stroke-opacity="0.75" stroke-width="1.2" />
+        <text x="138" y="178" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">6/2</text>
+        <rect x="182" y="160" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="216" y="178" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">6/3</text>
+        <rect x="260" y="160" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="294" y="178" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">6/4</text>
+        <rect x="338" y="160" width="68" height="28" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.1" />
+        <text x="372" y="178" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">6/5</text>
+      </g>
+
+      <!-- Entrance Gate with Built-in Class Span -->
+      <rect x="180" y="196" width="72" height="32" rx="5" fill="#0F172A" />
+      <rect x="186" y="211" width="60" height="17" rx="3" fill="#7DD3FC" fill-opacity="0.32" stroke="#7DD3FC" stroke-width="1" />
+      <rect x="186" y="198" width="60" height="12" rx="3" fill="#7DD3FC" />
+      <text x="216" y="207" text-anchor="middle" class="mono" font-size="8.8" font-weight="800" fill="#0F172A">6–9/2</text>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- STAGE 4 (MUCH LARGER): THPT LONG THÀNH — 3 GRADES x 12 CLASSES (36!)   -->
+    <!-- 10A1..10A12, 11A1..11A12, 12A1..12A12 (Spotlight 12A12)                -->
+    <!-- Size: 556 x 254 at (584, 708) | Car stops at (862, 1014) [0.51..0.58]  -->
+    <!-- ====================================================================== -->
+    <g transform="translate(584, 708)" filter="url(#softShadow)">
+      <ellipse cx="517" cy="78" rx="64" ry="42" fill="url(#spotHalo)">
+        <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.49;0.51;0.58;0.60;1" values="0.3;0.3;1;1;0.3;0.3" />
+      </ellipse>
+
+      <rect x="6" y="244" width="544" height="10" rx="5" fill="#1E3A5F" />
+      <!-- Grand Wide 3-Story High School Campus -->
+      <rect x="12" y="44" width="532" height="202" rx="8" fill="#E0E7FF" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1.4" />
+      <line x1="12" y1="102" x2="544" y2="102" stroke="#A5B4FC" stroke-opacity="0.35" stroke-width="2" />
+      <line x1="12" y1="148" x2="544" y2="148" stroke="#A5B4FC" stroke-opacity="0.35" stroke-width="2" />
+      <line x1="12" y1="194" x2="544" y2="194" stroke="#A5B4FC" stroke-opacity="0.35" stroke-width="2" />
+
+      <rect x="6" y="28" width="544" height="20" rx="5" fill="#4338CA" stroke="#A5B4FC" stroke-width="1.5" />
+
+      <!-- Built-in Rooftop Signboard -->
+      <rect x="134" y="2" width="288" height="33" rx="8" fill="#0F172A" stroke="#A5B4FC" stroke-width="1.7" />
+      <text x="278" y="24" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" letter-spacing="0.9" fill="#E0E7FF">THPT LONG THÀNH</text>
+
+      <!-- Exact 36 Classrooms: 10A1..10A12, 11A1..11A12, 12A1..12A12 -->
+      <g>
+        <rect x="19" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="39" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A1</text>
+        <rect x="62.5" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="82.5" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A2</text>
+        <rect x="106" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="126" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A3</text>
+        <rect x="149.5" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="169.5" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A4</text>
+        <rect x="193" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="213" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A5</text>
+        <rect x="236.5" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="256.5" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A6</text>
+        <rect x="280" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="300" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A7</text>
+        <rect x="323.5" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="343.5" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A8</text>
+        <rect x="367" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="387" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A9</text>
+        <rect x="410.5" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="430.5" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A10</text>
+        <rect x="454" y="62" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="474" y="81" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">12A11</text>
+        <rect x="495.5" y="59" width="44" height="38" rx="6" fill="url(#roomGlow)" stroke="#FFFFFF" stroke-width="2" filter="url(#glow)">
+          <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.49;0.51;0.58;0.60;1" values="0.75;0.75;1;1;0.75;0.75" />
+        </rect>
+        <rect x="498.5" y="68" width="38" height="20" rx="4" fill="#0F172A" stroke="#FDE68A" stroke-width="1.2" />
+        <text x="517.5" y="81" text-anchor="middle" class="mono" font-size="9.2" font-weight="800" fill="#FDE68A">12A12</text>
+        <rect x="19" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="39" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A1</text>
+        <rect x="62.5" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="82.5" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A2</text>
+        <rect x="106" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="126" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A3</text>
+        <rect x="149.5" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="169.5" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A4</text>
+        <rect x="193" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="213" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A5</text>
+        <rect x="236.5" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="256.5" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A6</text>
+        <rect x="280" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="300" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A7</text>
+        <rect x="323.5" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="343.5" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A8</text>
+        <rect x="367" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="387" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A9</text>
+        <rect x="410.5" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="430.5" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A10</text>
+        <rect x="454" y="108" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="474" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">11A11</text>
+        <rect x="497.5" y="108" width="40" height="32" rx="4" fill="#1E1B4B" stroke="#A5B4FC" stroke-opacity="0.8" stroke-width="1.2" />
+        <text x="517.5" y="127" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#C7D2FE">11A12</text>
+        <rect x="19" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="39" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A1</text>
+        <rect x="62.5" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="82.5" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A2</text>
+        <rect x="106" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="126" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A3</text>
+        <rect x="149.5" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="169.5" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A4</text>
+        <rect x="193" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="213" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A5</text>
+        <rect x="236.5" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="256.5" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A6</text>
+        <rect x="280" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="300" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A7</text>
+        <rect x="323.5" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="343.5" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A8</text>
+        <rect x="367" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="387" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A9</text>
+        <rect x="410.5" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="430.5" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A10</text>
+        <rect x="454" y="154" width="40" height="32" rx="4" fill="#1C2233" stroke="#64748B" stroke-opacity="0.55" stroke-width="1" />
+        <text x="474" y="173" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#94A3B8">10A11</text>
+        <rect x="497.5" y="154" width="40" height="32" rx="4" fill="#1E1B4B" stroke="#A5B4FC" stroke-opacity="0.8" stroke-width="1.2" />
+        <text x="517.5" y="173" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#C7D2FE">10A12</text>
+      </g>
+
+      <!-- Grand Pillared Entrance -->
+      <rect x="234" y="200" width="88" height="46" rx="5" fill="#1E1B4B" />
+      <rect x="242" y="210" width="72" height="36" rx="3" fill="#C084FC" fill-opacity="0.34" stroke="#A5B4FC" stroke-width="1" />
+      <line x1="278" y1="210" x2="278" y2="246" stroke="#A5B4FC" stroke-opacity="0.5" stroke-width="1.2" />
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- STAGE 5 (GRANDEST SCHOOL): ĐH CÔNG NGHIỆP TP.HCM · CNTT · KTPM         -->
+    <!-- Size: 612 x 286 at (52, 1044) | Spotlight: DHKTPM18CTT [0.69..0.76]    -->
+    <!-- ====================================================================== -->
+    <g transform="translate(52, 1044)" filter="url(#softShadow)">
+      <ellipse cx="486" cy="144" rx="108" ry="50" fill="url(#spotHalo)">
+        <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.67;0.69;0.76;0.78;1" values="0.32;0.32;1;1;0.32;0.32" />
+      </ellipse>
+
+      <rect x="6" y="276" width="600" height="10" rx="5" fill="#1E3A5F" />
+      <!-- Symmetrical Grand Multi-Wing Academic Complex -->
+      <rect x="16" y="60" width="580" height="218" rx="9" fill="#DBEAFE" stroke="#3B82F6" stroke-opacity="0.6" stroke-width="1.5" />
+      <line x1="16" y1="112" x2="596" y2="112" stroke="#2563EB" stroke-opacity="0.25" stroke-width="2" />
+      <line x1="16" y1="166" x2="596" y2="166" stroke="#2563EB" stroke-opacity="0.25" stroke-width="2" />
+      <line x1="16" y1="220" x2="596" y2="220" stroke="#2563EB" stroke-opacity="0.25" stroke-width="2" />
+
+      <!-- Central Glass Atrium Tower -->
+      <rect x="220" y="38" width="172" height="240" rx="7" fill="#1E3A8A" stroke="#7DD3FC" stroke-width="1.6" />
+      <rect x="236" y="92" width="140" height="114" rx="6" fill="#0EA5E9" fill-opacity="0.26" stroke="#7DD3FC" stroke-width="1.1" />
+      <line x1="282" y1="92" x2="282" y2="206" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1" />
+      <line x1="330" y1="92" x2="330" y2="206" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1" />
+      <line x1="236" y1="130" x2="376" y2="130" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1" />
+      <line x1="236" y1="168" x2="376" y2="168" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1" />
+
+      <!-- Built-in University Rooftop Signboard -->
+      <rect x="122" y="2" width="368" height="36" rx="9" fill="#0F172A" stroke="#7DD3FC" stroke-width="1.9" />
+      <text x="306" y="26" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" letter-spacing="0.9" fill="#7DD3FC">ĐH CÔNG NGHIỆP TP.HCM</text>
+
+      <!-- Built-in Faculty Plaque on Atrium -->
+      <rect x="242" y="54" width="128" height="26" rx="6" fill="#0F172A" stroke="#60A5FA" stroke-width="1.2" />
+      <text x="306" y="71" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#93C5FD">CNTT · KTPM</text>
+
+      <!-- Grand Entrance Portal -->
+      <rect x="266" y="220" width="80" height="58" rx="5" fill="#0F172A" stroke="#7DD3FC" stroke-width="1.3" />
+      <line x1="306" y1="220" x2="306" y2="278" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="1.2" />
+
+      <!-- Multi-Floor Academic Halls & Computer Labs -->
+      <g fill="#1C2233" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.1">
+        <rect x="30" y="74" width="52" height="28" rx="4" />
+        <rect x="92" y="74" width="52" height="28" rx="4" />
+        <rect x="154" y="74" width="52" height="28" rx="4" />
+        <rect x="30" y="124" width="52" height="30" rx="4" />
+        <rect x="92" y="124" width="52" height="30" rx="4" />
+        <rect x="154" y="124" width="52" height="30" rx="4" />
+        <rect x="30" y="178" width="52" height="30" rx="4" />
+        <rect x="92" y="178" width="52" height="30" rx="4" />
+        <rect x="154" y="178" width="52" height="30" rx="4" />
+        <rect x="30" y="232" width="52" height="32" rx="4" />
+        <rect x="92" y="232" width="52" height="32" rx="4" />
+        <rect x="154" y="232" width="52" height="32" rx="4" />
+        <rect x="406" y="74" width="52" height="28" rx="4" />
+        <rect x="468" y="74" width="52" height="28" rx="4" />
+        <rect x="530" y="74" width="52" height="28" rx="4" />
+        <rect x="406" y="178" width="52" height="30" rx="4" />
+        <rect x="468" y="178" width="52" height="30" rx="4" />
+        <rect x="530" y="178" width="52" height="30" rx="4" />
+        <rect x="406" y="232" width="52" height="32" rx="4" />
+        <rect x="468" y="232" width="52" height="32" rx="4" />
+        <rect x="530" y="232" width="52" height="32" rx="4" />
+      </g>
+
+      <!-- HIGHLIGHTED SOFTWARE ENGINEERING LAB: DHKTPM18CTT -->
+      <g>
+        <rect x="406" y="118" width="176" height="44" rx="7" fill="url(#roomGlow)" stroke="#FFFFFF" stroke-width="2" filter="url(#glow)">
+          <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.67;0.69;0.76;0.78;1" values="0.75;0.75;1;1;0.75;0.75" />
+        </rect>
+        <rect x="420" y="126" width="148" height="28" rx="6" fill="#0F172A" stroke="#FDE68A" stroke-width="1.4" />
+        <text x="494" y="145" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FDE68A">DHKTPM18CTT</text>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- STAGE 6 (TALLEST TOWER): TMA SOLUTIONS GLASS SKYSCRAPER                -->
+    <!-- Size: 488 x 312 at (656, 1412) | Car stops at (900, 1776) [0.87..0.94] -->
+    <!-- ====================================================================== -->
+    <g transform="translate(656, 1412)" filter="url(#softShadow)">
+      <ellipse cx="244" cy="176" rx="154" ry="54" fill="url(#spotHalo)">
+        <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.85;0.87;0.94;0.96;1" values="0.32;0.32;1;1;0.32;0.32" />
+      </ellipse>
+
+      <rect x="8" y="302" width="472" height="10" rx="5" fill="#134E4A" />
+      <rect x="24" y="110" width="84" height="194" rx="7" fill="#0F2942" stroke="#5EEAD4" stroke-opacity="0.48" stroke-width="1.3" />
+      <rect x="380" y="110" width="84" height="194" rx="7" fill="#0F2942" stroke="#5EEAD4" stroke-opacity="0.48" stroke-width="1.3" />
+      <rect x="98" y="42" width="292" height="262" rx="9" fill="url(#glassTower)" stroke="#6EE7B7" stroke-opacity="0.75" stroke-width="1.8" />
+
+      <line x1="138" y1="8" x2="138" y2="42" stroke="#6EE7B7" stroke-width="2" />
+      <circle cx="138" cy="8" r="3.2" fill="#6EE7B7"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite" /></circle>
+      <line x1="350" y1="14" x2="350" y2="42" stroke="#7DD3FC" stroke-width="2" />
+      <circle cx="350" cy="14" r="3.2" fill="#7DD3FC"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite" /></circle>
+
+      <!-- Built-in Skyscraper Signboard -->
+      <rect x="128" y="20" width="232" height="36" rx="8" fill="#0F172A" stroke="#6EE7B7" stroke-width="1.9" />
+      <text x="244" y="44" text-anchor="middle" class="sans" font-size="17" font-weight="800" letter-spacing="1.5" fill="#6EE7B7">TMA SOLUTIONS</text>
+
+      <!-- Curtain-Wall Glass Office Floors -->
+      <g fill="#7DD3FC" fill-opacity="0.22" stroke="#7DD3FC" stroke-opacity="0.36" stroke-width="1">
+        <rect x="116" y="72" width="56" height="24" rx="3" />
+        <rect x="184" y="72" width="56" height="24" rx="3" />
+        <rect x="252" y="72" width="56" height="24" rx="3" />
+        <rect x="320" y="72" width="56" height="24" rx="3" />
+        <rect x="116" y="108" width="56" height="24" rx="3" />
+        <rect x="184" y="108" width="56" height="24" rx="3" />
+        <rect x="252" y="108" width="56" height="24" rx="3" />
+        <rect x="320" y="108" width="56" height="24" rx="3" />
+        <rect x="116" y="220" width="56" height="24" rx="3" />
+        <rect x="184" y="220" width="56" height="24" rx="3" />
+        <rect x="252" y="220" width="56" height="24" rx="3" />
+        <rect x="320" y="220" width="56" height="24" rx="3" />
+        <rect x="38" y="128" width="56" height="20" rx="3" />
+        <rect x="38" y="160" width="56" height="20" rx="3" />
+        <rect x="38" y="192" width="56" height="20" rx="3" />
+        <rect x="38" y="224" width="56" height="20" rx="3" />
+        <rect x="394" y="128" width="56" height="20" rx="3" />
+        <rect x="394" y="160" width="56" height="20" rx="3" />
+        <rect x="394" y="192" width="56" height="20" rx="3" />
+        <rect x="394" y="224" width="56" height="20" rx="3" />
+      </g>
+
+      <!-- HIGHLIGHTED INTERNSHIP ENGINEERING FLOOR -->
+      <g>
+        <rect x="112" y="146" width="264" height="60" rx="8" fill="url(#roomGlow)" stroke="#FFFFFF" stroke-width="2" filter="url(#glow)">
+          <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.85;0.87;0.94;0.96;1" values="0.75;0.75;1;1;0.75;0.75" />
+        </rect>
+        <rect x="122" y="153" width="244" height="46" rx="6" fill="#0F172A" stroke="#6EE7B7" stroke-width="1.5" />
+        <text x="244" y="172" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#6EE7B7">INTERN  ·  3 MONTHS</text>
+        <text x="244" y="191" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FDE68A">24/08/2026 – 27/11/2026</text>
+      </g>
+
+      <rect x="196" y="256" width="96" height="48" rx="5" fill="#071526" stroke="#6EE7B7" stroke-width="1.4" />
+      <line x1="244" y1="256" x2="244" y2="304" stroke="#6EE7B7" stroke-opacity="0.6" stroke-width="1.2" />
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- STAGE 7: CONTINUING JOURNEY ∞ PORTAL (600, 1954)                       -->
+    <!-- ====================================================================== -->
+    <g transform="translate(600, 1954)">
+      <circle r="76" fill="url(#portalGlow)">
+        <animate attributeName="opacity" dur="30s" repeatCount="indefinite" keyTimes="0;0.93;0.97;1" values="0.5;0.5;1;0.8" />
+      </circle>
+      <circle r="24" stroke="#6EE7B7" stroke-width="1.8" fill="none">
+        <animate attributeName="r" values="24;58" dur="2.6s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.9;0" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <circle r="24" stroke="#7DD3FC" stroke-width="1.5" fill="none">
+        <animate attributeName="r" values="24;58" dur="2.6s" begin="1.3s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.85;0" dur="2.6s" begin="1.3s" repeatCount="indefinite" />
+      </circle>
+      <circle r="34" fill="#071926" stroke="#6EE7B7" stroke-width="2.4" filter="url(#glow)" />
+      <text x="0" y="11" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#6EE7B7" filter="url(#glow)">∞</text>
+      <g class="mono" font-size="18" font-weight="800" fill="#6EE7B7">
+        <text x="-56" y="6" text-anchor="middle">‹<animate attributeName="opacity" values="0.15;1;0.15" dur="1.4s" begin="0s" repeatCount="indefinite" /></text>
+        <text x="-72" y="6" text-anchor="middle">‹<animate attributeName="opacity" values="0.15;1;0.15" dur="1.4s" begin="0.3s" repeatCount="indefinite" /></text>
+        <text x="-88" y="6" text-anchor="middle">‹<animate attributeName="opacity" values="0.15;1;0.15" dur="1.4s" begin="0.6s" repeatCount="indefinite" /></text>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- ANIMATED BOY DRIVING CONVERTIBLE CAR ALONG THE SERPENTINE ROAD         -->
+    <!-- ====================================================================== -->
+    <g>
+      <animateMotion dur="30s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+        keyTimes="0;0.06;0.15;0.22;0.33;0.40;0.51;0.58;0.69;0.76;0.87;0.94;1"
+        keyPoints="0;0;0.1238;0.1238;0.3078;0.3078;0.4894;0.4894;0.6825;0.6825;0.8867;0.8867;1"
+        path="M 208 256 C 470 256, 630 360, 928 360 C 1152 360, 1152 580, 860 624 C 620 660, 480 682, 292 682 C 52 682, 52 930, 320 972 C 540 1004, 680 1014, 862 1014 C 1168 1014, 1168 1310, 880 1348 C 650 1376, 520 1384, 358 1384 C 42 1384, 42 1695, 340 1740 C 570 1772, 720 1776, 900 1776 C 1140 1776, 1140 1954, 600 1954" />
+
+      <polygon points="24,-7 86,-24 86,-2 24,-3" fill="url(#headlightCone)" />
+      <polygon points="24,3 86,2 86,24 24,7" fill="url(#headlightCone)" />
+
+      <rect x="-25" y="-14" width="52" height="30" rx="12" fill="#020617" fill-opacity="0.55" />
+      <rect x="-18" y="-16" width="11" height="4" rx="2" fill="#0F172A" />
+      <rect x="9" y="-16" width="11" height="4" rx="2" fill="#0F172A" />
+      <rect x="-18" y="12" width="11" height="4" rx="2" fill="#0F172A" />
+      <rect x="9" y="12" width="11" height="4" rx="2" fill="#0F172A" />
+
+      <rect x="-24" y="-13" width="50" height="26" rx="10" fill="url(#carBody)" stroke="#FDE68A" stroke-width="1.3" />
+      <rect x="11" y="-3" width="13" height="6" rx="2" fill="#FDE68A" fill-opacity="0.7" />
+      <rect x="24" y="-9" width="3" height="5" rx="1.5" fill="#FDE68A" filter="url(#glow)" />
+      <rect x="24" y="4" width="3" height="5" rx="1.5" fill="#FDE68A" filter="url(#glow)" />
+      <rect x="-25" y="-9" width="2.5" height="5" rx="1" fill="#F43F5E" filter="url(#glow)" />
+      <rect x="-25" y="4" width="2.5" height="5" rx="1" fill="#F43F5E" filter="url(#glow)" />
+
+      <rect x="-14" y="-10" width="22" height="20" rx="6" fill="#0F172A" stroke="#7DD3FC" stroke-opacity="0.5" stroke-width="1" />
+      <path d="M 5 -10 Q 11 0, 5 10 L 9 9 Q 14 0, 9 -9 Z" fill="#7DD3FC" fill-opacity="0.82" />
+      <path d="M 3 -5 A 4.5 4.5 0 0 1 3 5" stroke="#CBD5E1" stroke-width="1.5" fill="none" />
+
+      <!-- Illustrated Boy Driving -->
+      <ellipse cx="-5" cy="0" rx="5.5" ry="7.5" fill="#7DD3FC" />
+      <line x1="-2" y1="-5" x2="3" y2="-3.5" stroke="#7DD3FC" stroke-width="2.6" stroke-linecap="round" />
+      <line x1="-2" y1="5" x2="3" y2="3.5" stroke="#7DD3FC" stroke-width="2.6" stroke-linecap="round" />
+      <circle cx="3.5" cy="-3.5" r="1.7" fill="#FDBA74" />
+      <circle cx="3.5" cy="3.5" r="1.7" fill="#FDBA74" />
+      <circle cx="-4" cy="0" r="5.6" fill="#FDBA74" />
+      <circle cx="-5.5" cy="0" r="4.8" fill="#1C2233" />
+      <path d="M -1.5 -3.8 Q 2.5 0, -1.5 3.8" fill="#FDBA74" />
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="2038" rx="22" stroke="url(#frameRim)" stroke-width="1.25" fill="none" />
+</svg>

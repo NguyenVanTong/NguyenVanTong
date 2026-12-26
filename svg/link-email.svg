@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="82" viewBox="0 0 1200 82" fill="none">
+  <defs>
+    <linearGradient id="emCodeBg" x1="1" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111624"/>
+      <stop offset="55%" stop-color="#0E121D"/>
+      <stop offset="100%" stop-color="#0C101A"/>
+    </linearGradient>
+    <linearGradient id="emBtnBg" x1="1124" y1="14" x2="1124" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#16323B"/>
+      <stop offset="55%" stop-color="#10212A"/>
+      <stop offset="100%" stop-color="#0B151E"/>
+    </linearGradient>
+    <radialGradient id="emGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="emSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6EE7B7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="emDotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.1" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="emCodeClip">
+      <path d="M1 0 H860 V67 Q860 81 846 81 H15 Q1 81 1 67 Z"/>
+    </clipPath>
+    <clipPath id="emBtnClip">
+      <rect x="1124" y="14" width="58" height="58" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <!-- LEFT: Seamless Closing Slice of Continuous IDE Code Block (Line 4 + Line 5 + rounded bottom) -->
+  <g clip-path="url(#emCodeClip)">
+    <rect x="1" y="0" width="859" height="81" fill="url(#emCodeBg)"/>
+    <line x1="56" y1="0" x2="56" y2="81" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- Line 4 Code -->
+    <text x="40" y="16" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.8" fill="#475569">4</text>
+    <g font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="14.5">
+      <text x="92" y="16"><tspan fill="#A5B4FC" font-weight="600">email</tspan><tspan fill="#64748B">:</tspan></text>
+      <text x="190" y="16"><tspan fill="#6EE7B7">"nguyenvantong.work@gmail.com"</tspan><tspan fill="#64748B">,</tspan></text>
+    </g>
+
+    <!-- Line 5 Closing Brace -->
+    <text x="40" y="62" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.8" fill="#475569">5</text>
+    <text x="72" y="62" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="14.5"><tspan fill="#64748B">} </tspan><tspan fill="#C084FC" font-weight="600">as const</tspan><tspan fill="#64748B">;</tspan></text>
+    <rect x="174" y="49" width="7.4" height="15.5" rx="1.4" fill="#7DD3FC">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Continuous side + rounded bottom border -->
+  <path d="M1 0 V67 Q1 81 15 81 H846 Q860 81 860 67 V0" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- CURVED S-WIRE: Line 4 (y=11) -> Email App Icon (1124, 43) -->
+  <path d="M488 11 H860 C950 11 996 43 1094 43 H1118" stroke="#6EE7B7" stroke-opacity="0.20" stroke-width="3.2" fill="none"/>
+  <path d="M488 11 H860 C950 11 996 43 1094 43 H1118" stroke="#6EE7B7" stroke-opacity="0.82" stroke-width="1.5" stroke-dasharray="6 6" fill="none">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+  </path>
+  <circle r="3.1" fill="#D1FAE5" opacity="0" filter="url(#emDotGlow)">
+    <animateMotion path="M488 11 H860 C950 11 996 43 1094 43 H1118" dur="2.5s" begin="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="2.5s" begin="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="488" cy="11" r="3.6" fill="#0E121D" stroke="#6EE7B7" stroke-width="1.6"/>
+  <circle cx="488" cy="11" r="1.4" fill="#6EE7B7"/>
+  <circle cx="860" cy="11" r="3.2" fill="#0E121D" stroke="#6EE7B7" stroke-width="1.5"/>
+  <polygon points="1115,38.5 1124,43 1115,47.5" fill="#6EE7B7"/>
+
+  <!-- RIGHT: Square Mobile-App-Icon Email Button (58x58, rx=15, y=14..72) -->
+  <g clip-path="url(#emBtnClip)">
+    <rect x="1124" y="14" width="58" height="58" fill="url(#emBtnBg)"/>
+    <line x1="1136" y1="15.2" x2="1170" y2="15.2" stroke="#D1FAE5" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="1153" cy="43" r="24" fill="url(#emGlow)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="1080" y="14" width="44" height="1.8" fill="url(#emSweep)">
+      <animate attributeName="x" values="1080;1200" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(1137.2, 29.8) scale(1.75)">
+      <rect x="0.8" y="1.2" width="16.4" height="12.6" rx="2.8" fill="#6EE7B7" fill-opacity="0.16" stroke="#6EE7B7" stroke-width="1.2"/>
+      <path d="M1.9 3.1 L9 8.4 L16.1 3.1" stroke="#6EE7B7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="1124" y="14" width="58" height="58" rx="15" stroke="#6EE7B7" stroke-opacity="0.56" stroke-width="1.35"/>
+</svg>

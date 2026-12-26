@@ -1,0 +1,405 @@
+<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="msBg" x1="0" y1="0" x2="1200" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D14" />
+      <stop offset="50%" stop-color="#101420" />
+      <stop offset="100%" stop-color="#0D1019" />
+    </linearGradient>
+
+    <linearGradient id="msRim" x1="0" y1="0" x2="1200" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.26" />
+    </linearGradient>
+
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171D2E" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#111624" stop-opacity="0.88" />
+    </linearGradient>
+
+    <linearGradient id="planeBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121726" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0D101A" stop-opacity="0.62" />
+    </linearGradient>
+
+    <linearGradient id="kafkaBar" x1="450" y1="0" x2="888" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19182E" />
+      <stop offset="50%" stop-color="#201C38" />
+      <stop offset="100%" stop-color="#171A2E" />
+    </linearGradient>
+
+    <linearGradient id="asyncSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#A5B4FC" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="msGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.042" stroke-width="1" />
+    </pattern>
+
+    <filter id="pktGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+
+    <filter id="elevShadow" x="-12%" y="-15%" width="124%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#02040A" flood-opacity="0.6" />
+    </filter>
+
+    <clipPath id="msClip">
+      <rect x="1" y="1" width="1198" height="558" rx="20" />
+    </clipPath>
+
+    <clipPath id="kafkaClip">
+      <rect x="450" y="276" width="438" height="52" rx="12" />
+    </clipPath>
+
+    <clipPath id="obsWaveClip">
+      <rect x="1032" y="476" width="122" height="36" rx="7" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#msClip)">
+    <rect width="1200" height="560" fill="url(#msBg)" />
+    <rect width="1200" height="560" fill="url(#msGrid)" />
+
+    <!-- Header Bar + Semantic Traffic Legend -->
+    <g>
+      <rect x="34" y="18" width="32" height="20" rx="5" fill="#1C1932" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1" />
+      <text x="50" y="32" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#C084FC">02</text>
+      <text x="78" y="32" class="mono" font-size="12.5" font-weight="700" letter-spacing="2" fill="#F1F5F9">MICROSERVICES ARCHITECTURE</text>
+
+      <g class="mono" font-size="10" font-weight="600" fill="#94A3B8">
+        <circle cx="774" cy="28" r="3.4" fill="#7DD3FC" /><text x="784" y="32">SYNC</text>
+        <circle cx="842" cy="28" r="3.4" fill="#C084FC" /><text x="852" y="32">ASYNC</text>
+        <circle cx="916" cy="28" r="3.4" fill="#FDE68A" /><text x="926" y="32">CACHE</text>
+        <circle cx="992" cy="28" r="3.4" fill="#6EE7B7" /><text x="1002" y="32">TRACE</text>
+        <rect x="1086" y="17" width="80" height="22" rx="6" fill="#131E24" stroke="#6EE7B7" stroke-width="1">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.82;0.88;0.96;1" values="0.3;0.3;1;0.3;0.3" />
+        </rect>
+        <text x="1126" y="32" text-anchor="middle" fill="#6EE7B7" font-weight="700">200 OK</text>
+      </g>
+      <line x1="34" y1="50" x2="1166" y2="50" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- LEFT: LIVE INFRASTRUCTURE-AS-CODE WINDOW (cluster.yaml — Synced 10s!)  -->
+    <!-- ====================================================================== -->
+    <g transform="translate(34, 70)" filter="url(#elevShadow)">
+      <rect width="368" height="456" rx="14" fill="url(#cardGlass)" stroke="#C084FC" stroke-opacity="0.30" stroke-width="1.15" />
+
+      <!-- Window Chrome -->
+      <path d="M 0 14 A 14 14 0 0 1 14 0 L 354 0 A 14 14 0 0 1 368 14 L 368 28 L 0 28 Z" fill="#141928" />
+      <line x1="0" y1="28" x2="368" y2="28" stroke="#22293D" stroke-width="1" />
+      <circle cx="18" cy="14" r="3.8" fill="#FDA4AF" fill-opacity="0.75" />
+      <circle cx="32" cy="14" r="3.8" fill="#FDE68A" fill-opacity="0.75" />
+      <circle cx="46" cy="14" r="3.8" fill="#6EE7B7" fill-opacity="0.75" />
+      <text x="64" y="18" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8">cluster.yaml</text>
+      <text x="352" y="18" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#6EE7B7">● EKS PROD</text>
+
+      <!-- Synchronized Active Line Bar (10s Cycle Matching Live Distributed Trace!) -->
+      <rect x="2" y="64" width="364" height="24" fill="#7DD3FC" fill-opacity="0.11">
+        <animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.06;0.14;0.22;0.30;0.40;0.52;0.60;0.78"
+          values="64;116;168;220;272;246;298;324;376" />
+      </rect>
+
+      <!-- Line Numbers (1..14) -->
+      <g class="mono" font-size="10" fill="#475569" text-anchor="end">
+        <text x="26" y="54">1</text>
+        <text x="26" y="80">2</text>
+        <text x="26" y="106">3</text>
+        <text x="26" y="132">4</text>
+        <text x="26" y="158">5</text>
+        <text x="26" y="184">6</text>
+        <text x="26" y="210">7</text>
+        <text x="26" y="236">8</text>
+        <text x="26" y="262">9</text>
+        <text x="26" y="288">10</text>
+        <text x="26" y="314">11</text>
+        <text x="26" y="340">12</text>
+        <text x="26" y="366">13</text>
+        <text x="26" y="392">14</text>
+      </g>
+
+      <!-- Clean Infrastructure-as-Code YAML -->
+      <g class="mono" font-size="10.8">
+        <text x="36" y="54"><tspan fill="#C084FC">cluster: </tspan><tspan fill="#6EE7B7">aws-eks-prod</tspan></text>
+        <text x="36" y="80"><tspan fill="#C084FC">clients: </tspan><tspan fill="#94A3B8">[</tspan><tspan fill="#7DD3FC">Next.js</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">React</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">RN</tspan><tspan fill="#94A3B8">]</tspan></text>
+        <text x="36" y="106"><tspan fill="#C084FC">edge:</tspan></text>
+        <text x="36" y="132"><tspan fill="#94A3B8">  - </tspan><tspan fill="#FDE68A">Route53 · CloudFront</tspan></text>
+        <text x="36" y="158"><tspan fill="#94A3B8">  - </tspan><tspan fill="#FDBA74">AWS WAF · ALB</tspan></text>
+        <text x="36" y="184"><tspan fill="#94A3B8">  - </tspan><tspan fill="#7DD3FC">API Gateway (JWT)</tspan></text>
+        <text x="36" y="210"><tspan fill="#C084FC">services:</tspan></text>
+        <text x="36" y="236"><tspan fill="#94A3B8">  node:   [</tspan><tspan fill="#7DD3FC">CoreBFF</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#5EEAD4">Realtime</tspan><tspan fill="#94A3B8">]</tspan></text>
+        <text x="36" y="262"><tspan fill="#94A3B8">  spring: [</tspan><tspan fill="#6EE7B7">Auth</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C084FC">OrderPay</tspan><tspan fill="#94A3B8">]</tspan></text>
+        <text x="36" y="288"><tspan fill="#C084FC">cache:   </tspan><tspan fill="#FDE68A">Redis</tspan></text>
+        <text x="36" y="314"><tspan fill="#C084FC">broker:  </tspan><tspan fill="#94A3B8">[</tspan><tspan fill="#C084FC">Kafka</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C084FC">RabbitMQ</tspan><tspan fill="#94A3B8">]</tspan></text>
+        <text x="36" y="340"><tspan fill="#C084FC">storage: </tspan><tspan fill="#94A3B8">[</tspan><tspan fill="#7DD3FC">MySQL</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#6EE7B7">Mongo</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FDE68A">S3</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C084FC">ES</tspan><tspan fill="#94A3B8">]</tspan></text>
+        <text x="36" y="366"><tspan fill="#C084FC">cicd:    </tspan><tspan fill="#94A3B8">[</tspan><tspan fill="#7DD3FC">Git</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">Actions</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">Docker</tspan><tspan fill="#94A3B8">]</tspan></text>
+        <text x="36" y="392"><tspan fill="#C084FC">observe: </tspan><tspan fill="#94A3B8">[</tspan><tspan fill="#6EE7B7">OTel</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#6EE7B7">Grafana</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#6EE7B7">CW</tspan><tspan fill="#94A3B8">]</tspan></text>
+      </g>
+
+      <rect x="36" y="403" width="7" height="12" rx="1" fill="#C084FC">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Bottom Status Bar -->
+      <line x1="0" y1="426" x2="368" y2="426" stroke="#22293D" stroke-width="1" />
+      <text x="16" y="445" class="mono" font-size="9.5" fill="#64748B">IaC  ·  K8s</text>
+      <text x="352" y="445" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#6EE7B7">✓ 4 SERVICES HEALTHY</text>
+
+      <circle cx="368" cy="228" r="4.5" fill="#141928" stroke="#7DD3FC" stroke-width="1.6" />
+    </g>
+
+    <!-- Bridge Conduit: cluster.yaml -> Live Cluster Topology -->
+    <line x1="402" y1="298" x2="432" y2="298" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.5" />
+    <circle r="2.8" fill="#7DD3FC" filter="url(#pktGlow)">
+      <animateMotion dur="1.6s" repeatCount="indefinite" path="M 402 298 L 432 298" />
+    </circle>
+
+    <!-- ====================================================================== -->
+    <!-- RIGHT: DEPTH-LAYERED LIVE DISTRIBUTED TRACE TOPOLOGY (x=432..1166)     -->
+    <!-- ====================================================================== -->
+
+    <!-- Row 1: Clients -> AWS Edge -> API Gateway -->
+    <g stroke="#7DD3FC" stroke-opacity="0.36" stroke-width="1.4">
+      <line x1="636" y1="96" x2="668" y2="96" />
+      <line x1="882" y1="96" x2="914" y2="96" />
+    </g>
+    <g filter="url(#elevShadow)">
+      <rect x="432" y="70" width="204" height="52" rx="12" fill="url(#cardGlass)" stroke="#7DD3FC" stroke-width="1.15">
+        <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.04;0.12;1" values="0.28;0.95;0.28;0.28" />
+      </rect>
+      <text x="534" y="101" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F1F5F9">Next.js · React · RN</text>
+
+      <rect x="668" y="70" width="214" height="52" rx="12" fill="url(#cardGlass)" stroke="#FDE68A" stroke-width="1.15">
+        <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.06;0.14;0.22;1" values="0.28;0.28;0.95;0.28;0.28" />
+      </rect>
+      <text x="775" y="101" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#FDE68A">AWS CloudFront · WAF</text>
+
+      <rect x="914" y="70" width="252" height="52" rx="12" fill="url(#cardGlass)" stroke="#7DD3FC" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.12;0.18;0.26;1" values="0.28;0.28;1;0.28;0.28" />
+      </rect>
+      <text x="1040" y="101" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#E0F2FE">API Gateway · JWT</text>
+    </g>
+
+    <!-- Elevated AWS EKS Cluster Frame -->
+    <rect x="432" y="146" width="734" height="298" rx="16" fill="url(#planeBg)" stroke="#2A334A" stroke-width="1.2" stroke-dasharray="6 5" />
+    <rect x="448" y="136" width="252" height="20" rx="10" fill="#141928" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1" />
+    <text x="574" y="150" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">AWS EKS · DOCKER · KUBERNETES</text>
+
+    <!-- Gateway -> Services Distribution Bus -->
+    <g stroke="#7DD3FC" stroke-opacity="0.28" stroke-width="1.3" fill="none">
+      <path d="M 1040 122 L 1040 132 L 710 132 L 710 174" />
+      <path d="M 530 132 L 530 174" />
+      <path d="M 890 132 L 890 174" />
+      <path d="M 1070 132 L 1070 174" />
+    </g>
+
+    <!-- Inter-service gRPC Conduits -->
+    <g stroke="#7DD3FC" stroke-opacity="0.4" stroke-width="1.4" stroke-dasharray="4 3">
+      <line x1="610" y1="208" x2="630" y2="208" />
+      <line x1="790" y1="208" x2="810" y2="208" />
+      <line x1="970" y1="208" x2="990" y2="208" />
+    </g>
+
+    <!-- 4 Microservices Cards (w=160, h=68, x=450, 630, 810, 990) -->
+    <g filter="url(#elevShadow)">
+      <g transform="translate(450, 174)">
+        <rect width="160" height="68" rx="11" fill="url(#cardGlass)" stroke="#6EE7B7" stroke-width="1.2">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.20;0.28;0.38;1" values="0.28;0.28;1;0.28;0.28" />
+        </rect>
+        <text x="14" y="25" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Auth &amp; User</text>
+        <rect x="14" y="36" width="84" height="20" rx="5" fill="#132224" stroke="#6EE7B7" stroke-opacity="0.45" stroke-width="1" />
+        <text x="56" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">Spring Boot</text>
+      </g>
+
+      <g transform="translate(630, 174)">
+        <rect width="160" height="68" rx="11" fill="url(#cardGlass)" stroke="#7DD3FC" stroke-width="1.2">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.18;0.26;0.40;1" values="0.28;0.28;1;0.28;0.28" />
+        </rect>
+        <text x="14" y="25" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Core BFF</text>
+        <rect x="14" y="36" width="66" height="20" rx="5" fill="#14202E" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1" />
+        <text x="47" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">Node.js</text>
+      </g>
+
+      <g transform="translate(810, 174)">
+        <rect width="160" height="68" rx="11" fill="url(#cardGlass)" stroke="#C084FC" stroke-width="1.2">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.38;0.46;0.58;1" values="0.28;0.28;1;0.28;0.28" />
+        </rect>
+        <text x="14" y="25" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Order &amp; Pay</text>
+        <rect x="14" y="36" width="84" height="20" rx="5" fill="#132224" stroke="#6EE7B7" stroke-opacity="0.45" stroke-width="1" />
+        <text x="56" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">Spring Boot</text>
+      </g>
+
+      <g transform="translate(990, 174)">
+        <rect width="160" height="68" rx="11" fill="url(#cardGlass)" stroke="#5EEAD4" stroke-width="1.2">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.66;0.74;0.86;1" values="0.28;0.28;1;0.28;0.28" />
+        </rect>
+        <text x="14" y="25" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Realtime</text>
+        <rect x="14" y="36" width="66" height="20" rx="5" fill="#14202E" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1" />
+        <text x="47" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">Node.js</text>
+      </g>
+    </g>
+
+    <!-- Event & Cache Conduits -->
+    <g fill="none" stroke-width="1.3">
+      <line x1="530" y1="242" x2="530" y2="276" stroke="#C084FC" stroke-opacity="0.35" stroke-dasharray="4 3" />
+      <line x1="710" y1="242" x2="710" y2="276" stroke="#C084FC" stroke-opacity="0.35" stroke-dasharray="4 3" />
+      <line x1="860" y1="242" x2="860" y2="276" stroke="#C084FC" stroke-opacity="0.48" stroke-dasharray="4 3" />
+      <path d="M 756 242 L 756 260 L 972 260 L 972 276" stroke="#FDE68A" stroke-opacity="0.42" />
+      <path d="M 888 302 L 902 302 L 902 252 L 1030 252 L 1030 242" stroke="#C084FC" stroke-opacity="0.42" stroke-dasharray="4 3" />
+    </g>
+
+    <!-- Event Bus (Kafka/RabbitMQ) & Cache (Redis) -->
+    <g filter="url(#elevShadow)">
+      <rect x="450" y="276" width="438" height="52" rx="12" fill="url(#kafkaBar)" stroke="#C084FC" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.52;0.60;0.74;1" values="0.28;0.28;1;0.28;0.28" />
+      </rect>
+      <g clip-path="url(#kafkaClip)">
+        <rect x="330" y="325" width="140" height="3" fill="url(#asyncSweep)">
+          <animate attributeName="x" values="330;900" dur="3.4s" repeatCount="indefinite" />
+        </rect>
+      </g>
+      <text x="669" y="307" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#E9D5FF">Apache Kafka  ·  RabbitMQ</text>
+
+      <rect x="910" y="276" width="240" height="52" rx="12" fill="url(#cardGlass)" stroke="#FDE68A" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.28;0.35;0.46;1" values="0.28;0.28;1;0.28;0.28" />
+      </rect>
+      <circle cx="936" cy="302" r="4" fill="#FDE68A" />
+      <text x="1038" y="307" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FEF3C7">Redis  ·  Cache</text>
+    </g>
+
+    <!-- Persistence Conduits & 4 DB Cards -->
+    <g stroke="#7DD3FC" stroke-opacity="0.3" stroke-width="1.3">
+      <line x1="530" y1="328" x2="530" y2="368" />
+      <line x1="710" y1="328" x2="710" y2="368" />
+      <line x1="860" y1="328" x2="860" y2="368" />
+      <line x1="1070" y1="328" x2="1070" y2="368" />
+    </g>
+
+    <g filter="url(#elevShadow)">
+      <g transform="translate(450, 368)">
+        <rect width="160" height="56" rx="11" fill="url(#cardGlass)" stroke="#7DD3FC" stroke-width="1.15">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.54;0.62;0.74;1" values="0.28;0.28;0.95;0.28;0.28" />
+        </rect>
+        <text x="80" y="33" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">MySQL</text>
+      </g>
+      <g transform="translate(630, 368)">
+        <rect width="160" height="56" rx="11" fill="url(#cardGlass)" stroke="#6EE7B7" stroke-width="1.15">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.58;0.66;0.78;1" values="0.28;0.28;0.95;0.28;0.28" />
+        </rect>
+        <text x="80" y="33" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">MongoDB</text>
+      </g>
+      <g transform="translate(810, 368)">
+        <rect width="160" height="56" rx="11" fill="url(#cardGlass)" stroke="#FDE68A" stroke-width="1.15">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.60;0.68;0.80;1" values="0.28;0.28;0.95;0.28;0.28" />
+        </rect>
+        <text x="80" y="33" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FEF3C7">AWS S3</text>
+      </g>
+      <g transform="translate(990, 368)">
+        <rect width="160" height="56" rx="11" fill="url(#cardGlass)" stroke="#C084FC" stroke-width="1.15">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.66;0.74;0.86;1" values="0.28;0.28;0.95;0.28;0.28" />
+        </rect>
+        <text x="80" y="33" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Elasticsearch</text>
+      </g>
+    </g>
+
+    <!-- Bottom Platform Strip: CI/CD & Observability -->
+    <line x1="600" y1="444" x2="600" y2="466" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1.3" />
+    <line x1="970" y1="444" x2="970" y2="466" stroke="#6EE7B7" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="3 3" />
+
+    <g filter="url(#elevShadow)">
+      <g transform="translate(432, 466)">
+        <rect width="346" height="58" rx="12" fill="url(#cardGlass)" stroke="#7DD3FC" stroke-opacity="0.28" stroke-width="1.1" />
+        <rect x="12" y="17" width="56" height="24" rx="6" fill="#151E30" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1" />
+        <text x="40" y="33" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">CI/CD</text>
+        <text x="80" y="33" class="mono" font-size="10.5" font-weight="600" fill="#CBD5E1">Git → Actions → Docker → EKS</text>
+      </g>
+
+      <g transform="translate(796, 466)">
+        <rect width="370" height="58" rx="12" fill="url(#cardGlass)" stroke="#6EE7B7" stroke-width="1.15">
+          <animate attributeName="stroke-opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.78;0.84;0.95;1" values="0.28;0.28;0.95;0.28;0.28" />
+        </rect>
+        <rect x="12" y="17" width="84" height="24" rx="6" fill="#132224" stroke="#6EE7B7" stroke-opacity="0.45" stroke-width="1" />
+        <text x="54" y="33" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">OBSERVE</text>
+        <text x="108" y="27" class="mono" font-size="10" font-weight="600" fill="#E2E8F0">OTel · Prometheus</text>
+        <text x="108" y="43" class="mono" font-size="10" font-weight="600" fill="#94A3B8">Grafana · CloudWatch</text>
+      </g>
+    </g>
+
+    <!-- Live Heartbeat Wave inside Observability -->
+    <g clip-path="url(#obsWaveClip)">
+      <rect x="1032" y="476" width="122" height="36" rx="7" fill="#0D1019" stroke="#6EE7B7" stroke-opacity="0.22" stroke-width="1" />
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="64 0" dur="2.4s" repeatCount="indefinite" />
+        <path d="M 968 495 L 982 495 L 988 485 L 994 504 L 1000 490 L 1006 495 L 1032 495 L 1046 495 L 1052 485 L 1058 504 L 1064 490 L 1070 495 L 1096 495 L 1110 495 L 1116 485 L 1122 504 L 1128 490 L 1134 495 L 1160 495"
+              stroke="#6EE7B7" stroke-width="1.4" fill="none" stroke-linejoin="round" filter="url(#pktGlow)" />
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!-- CHOREOGRAPHED 10s DISTRIBUTED REQUEST TRACE (Synced With cluster.yaml) -->
+    <!-- ====================================================================== -->
+    <g filter="url(#pktGlow)">
+      <!-- Sync Ingress -> Core BFF -->
+      <circle r="3.6" fill="#7DD3FC" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.01;0.27;0.29;1" values="0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.16;0.28;1" keyPoints="0;0.54;1;1"
+          path="M 636 96 L 1040 96 L 1040 132 L 710 132 L 710 174" />
+      </circle>
+      <!-- Sync Auth Check -->
+      <circle r="3.2" fill="#7DD3FC" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.23;0.25;0.33;0.35;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.24;0.34;1" keyPoints="0;0;1;1" path="M 630 208 L 610 208" />
+      </circle>
+      <!-- Fast Cache Probe -> Redis (Warm Amber) -->
+      <circle r="3.6" fill="#FDE68A" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.27;0.29;0.41;0.43;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.28;0.42;1" keyPoints="0;0;1;1" path="M 756 242 L 756 260 L 972 260 L 972 276" />
+      </circle>
+      <!-- Sync gRPC -> Order & Pay -->
+      <circle r="3.4" fill="#7DD3FC" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.37;0.39;0.47;0.49;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.38;0.48;1" keyPoints="0;0;1;1" path="M 790 208 L 810 208" />
+      </circle>
+      <!-- Async Event -> Kafka -> Realtime (Lavender) -->
+      <circle r="3.8" fill="#C084FC" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.47;0.49;0.77;0.79;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.48;0.58;0.78;1" keyPoints="0;0;0.36;1;1" path="M 860 242 L 860 302 L 902 302 L 902 252 L 1030 252 L 1030 242" />
+      </circle>
+      <!-- Persistence Fan-Out -->
+      <circle r="3.2" fill="#7DD3FC" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.53;0.55;0.67;0.69;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.54;0.68;1" keyPoints="0;0;1;1" path="M 530 328 L 530 368" />
+      </circle>
+      <circle r="3.2" fill="#6EE7B7" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.55;0.57;0.69;0.71;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.56;0.70;1" keyPoints="0;0;1;1" path="M 710 328 L 710 368" />
+      </circle>
+      <circle r="3.2" fill="#FDE68A" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.57;0.59;0.71;0.73;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.58;0.72;1" keyPoints="0;0;1;1" path="M 860 328 L 860 368" />
+      </circle>
+      <circle r="3.2" fill="#C084FC" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.63;0.65;0.75;0.77;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.64;0.76;1" keyPoints="0;0;1;1" path="M 1070 328 L 1070 368" />
+      </circle>
+      <!-- Telemetry Trace Drop (Soft Mint) -->
+      <circle r="3.5" fill="#6EE7B7" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.77;0.79;0.89;0.91;1" values="0;0;1;1;0;0" />
+        <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.78;0.90;1" keyPoints="0;0;1;1" path="M 970 444 L 970 466" />
+      </circle>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="558" rx="20" stroke="url(#msRim)" stroke-width="1.15" fill="none" />
+</svg>
