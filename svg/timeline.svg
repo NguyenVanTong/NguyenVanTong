@@ -133,7 +133,6 @@
     <!-- Header Bar -->
     <g>
       <rect x="34" y="20" width="32" height="20" rx="5" fill="#0B222A" stroke="#6EE7B7" stroke-opacity="0.5" stroke-width="1" />
-      <text x="50" y="34" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">03</text>
       <text x="78" y="34" class="mono" font-size="12.5" font-weight="700" letter-spacing="2" fill="#F1F5F9">JOURNEY ROADMAP</text>
       <text x="1166" y="34" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.8" fill="#7DD3FC">ORIGIN  →  ∞</text>
       <line x1="34" y1="52" x2="1166" y2="52" stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="1" />
