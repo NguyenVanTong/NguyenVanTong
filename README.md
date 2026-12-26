@@ -21,8 +21,3 @@
 </div>
 
 <br />
-
-<!-- FOOTER -->
-<div align="center">
-  <img src="svg/footer.svg" width="100%" alt="$ exit 0 · Nguyen Van Tong · ∞" />
-</div>
