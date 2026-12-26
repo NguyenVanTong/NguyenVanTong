@@ -30,10 +30,7 @@
 
 <!-- 04 // CONNECT (Continuous connect.ts -> Direct Wires -> Vertical App-Icon Buttons) -->
 <div align="center">
-  <img src="svg/connect-top.svg" width="96%" alt="connect.ts" /><br />
-  <a href="https://github.com/NguyenVanTong"><img src="svg/link-github.svg" width="96%" alt="GitHub" /></a><br />
-  <a href="https://www.linkedin.com/in/nguyenvantong/"><img src="svg/link-linkedin.svg" width="96%" alt="LinkedIn" /></a><br />
-  <a href="mailto:nguyenvantong.work@gmail.com"><img src="svg/link-email.svg" width="96%" alt="Email" /></a>
+  <img src="svg/connect-top.svg" width="100%" align="top" alt="connect.ts" /><br /><a href="https://github.com/NguyenVanTong"><img src="svg/link-github.svg" width="100%" align="top" alt="GitHub" /></a><br /><a href="https://www.linkedin.com/in/nguyenvantong/"><img src="svg/link-linkedin.svg" width="100%" align="top" alt="LinkedIn" /></a><br /><a href="mailto:nguyenvantong.work@gmail.com"><img src="svg/link-email.svg" width="100%" align="top" alt="Email" /></a>
 </div>
 
 <br />
